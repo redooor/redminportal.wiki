@@ -1,3 +1,6 @@
+These helpers may need to be moved to their respective classes for clarity.
+For example, joinPaths should go into Classes\Filesystem, and printMenu should go into UI\Html.
+
 ## formatCurrency($value, $currency)
 
 Static method.
