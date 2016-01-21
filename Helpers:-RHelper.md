@@ -1,5 +1,5 @@
-These helpers may need to be moved to their respective classes for clarity.
-For example, joinPaths should go into Classes\Filesystem, and printMenu should go into UI\Html.
+_These helpers may need to be moved to their respective classes for clarity._
+_For example, joinPaths should go into Classes\Filesystem, and printMenu should go into UI\Html._
 
 ## formatCurrency($value, $currency)
 
